@@ -1,5 +1,5 @@
 // Фильм из поиска (краткая информация)
-export interface MovieSearchResult {
+export type MovieSearchResult = {
     imdbID: string;
     Title: string;
     Year: string;
@@ -8,7 +8,7 @@ export interface MovieSearchResult {
 }
 
 // Детальная информация о фильме
-export interface MovieDetails {
+export type MovieDetails = {
     imdbID: string;
     Title: string;
     Year: string;
@@ -38,7 +38,7 @@ export interface MovieDetails {
 }
 
 // Ответ API при поиске
-export interface SearchResponse {
+export type SearchResponse = {
     Search: MovieSearchResult[];
     totalResults: string;
     Response: string;

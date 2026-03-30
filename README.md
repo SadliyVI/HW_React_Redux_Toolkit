@@ -2,11 +2,23 @@
 
 ## Поиск фильмов
 
-[![Deploy to GitHub Pages](https://github.com/SadliyVI/HW_React_Redux_Toolkit/actions/workflows/main.yml/badge.svg)](https://github.com/SadliyVI/HW_React_Redux_Toolkit/actions/workflows/main.yml)
-
 >Приложение для поиска фильмов через **OMDb API**
 
 ## Возможности
+
+- Поиск фильмов по названию
+- Отображение результатов в виде карточек
+- Переход на страницу с подробной информацией о фильме
+- Добавление фильмов в избранное
+- Удаление фильмов из избранного
+- Отдельная страница с избранными фильмами
+- Сохранение избранного в `localStorage`
+- Пагинация на странице поиска
+- Пагинация на странице избранного
+- Обработка состояний загрузки
+- Отображение ошибок API и сети
+- Сообщение при отсутствии результатов поиска
+- Адаптивное отображение карточек
 
 ## Стэк технологий
 
@@ -20,7 +32,3 @@
 
 - npm install
 - npm run dev
-
-## Online demo
-
-[![Online demo](public/demo.jpg)](https://sadliyvi.github.io/HW_React_Redux_Toolkit/)
